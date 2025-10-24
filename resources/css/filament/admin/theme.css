@@ -1,0 +1,23 @@
+@import '../../../../vendor/filament/filament/resources/css/theme.css';
+
+@source '../../../../app/Filament/**/*';
+@source '../../../../resources/views/filament/**/*';
+
+body{
+  background-color:   #4f46e5;
+    --filament-primary-color-hover: #4338ca;
+    --filament-primary-color-pressed: #3730a3;
+    --filament-primary-color-focus: #818cf8;
+
+}
+
+nav{
+    background-color: #0f0a47;
+    padding: 4px;
+}
+table{
+    background-color: #3730a3;
+}
+.fi-ta-header-toolbar{
+    background-color: #0f0a47;
+}
